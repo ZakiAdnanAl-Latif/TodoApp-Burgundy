@@ -4,6 +4,22 @@ Aplikasi **To-Do List** berbasis **React Native (Expo)** dengan desain **Burgund
 
 ---
 
+## Tampilan Aplikasi
+
+<p align="center">
+  <img src="assets/preview-app.jpeg" alt="Preview Aplikasi TodoApp Burgundy Premium" width="300" />
+</p>
+
+Pada tampilan di atas terlihat:
+- **Header Modern Burgundy**: Judul **"My Tasks"**, subjudul *"Stay productive, stay focused."*, dan badge persentase penyelesaian di kanan atas.
+- **Dashboard Ringkasan**: Tiga kartu ringkas yang menampilkan jumlah tugas **Semua**, **Belum**, dan **Selesai** secara real-time.
+- **Progress Indicator**: Kartu **Progress Penyelesaian** lengkap dengan rasio, persentase, dan progress bar yang berubah hijau saat mencapai `100%`.
+- **Input & Tombol Tambah (`+`)**: Kolom input tugas baru berdampingan dengan tombol `+` berwarna burgundy utama.
+- **Filter & Aksi Cepat**: Tab filter **Semua**, **Belum Selesai**, dan **Selesai**, serta tombol **Hapus yang Selesai** yang menampilkan jumlah tugas selesai.
+- **Task Card**: Kartu tugas membulat dengan checkbox status, efek teks dicoret/redup saat selesai, serta tombol hapus dengan konfirmasi dialog.
+
+---
+
 ## Fitur Utama
 
 - **Tambah Tugas Cepat**: Tambahkan tugas baru melalui kolom input dan tombol `+` yang menonjol (atau langsung tekan tombol *Done/Enter* di keyboard).
@@ -51,7 +67,7 @@ Aplikasi dibangun murni menggunakan komponen dan API bawaan React Native (`Anima
 
 ```text
 TodoApp/
-├── assets/          # Ikon aplikasi dan splash screen
+├── assets/          # Ikon aplikasi, splash screen, dan preview-app.jpeg
 ├── App.js           # Komponen utama, state, penyimpanan AsyncStorage, dan styling
 ├── index.js         # Entry point aplikasi
 ├── app.json         # Konfigurasi Expo
